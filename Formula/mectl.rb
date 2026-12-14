@@ -1,16 +1,16 @@
 class Mectl < Formula
   desc "MiddlEarth command-line client"
   homepage "https://github.com/janfonas/mectl-releases"
-  version "0.18.2"
+  version "0.19.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/janfonas/mectl-releases/releases/download/v0.18.2/mectl_0.18.2_darwin_arm64.tar.gz"
-      sha256 "885793043ffd979e8d05153e8c9ece02e61de8df8a8d18a497a2e8ab870af45d"
+      url "https://github.com/janfonas/mectl-releases/releases/download/v0.19.0/mectl_0.19.0_darwin_arm64.tar.gz"
+      sha256 "ac94ebd85143799b5cb99c20a0454027f3296fdf85feece71139e8c261ffe109"
     end
     on_intel do
-      url "https://github.com/janfonas/mectl-releases/releases/download/v0.18.2/mectl_0.18.2_darwin_amd64.tar.gz"
-      sha256 "f8430af949d3a6fa721186f1731cfd4dd9daa004443f708f2d8fa912b0ff26ac"
+      url "https://github.com/janfonas/mectl-releases/releases/download/v0.19.0/mectl_0.19.0_darwin_amd64.tar.gz"
+      sha256 "6bc7f5f6a33a7ad1ea83c7542c17b4d2021c689d81ba21ad77ef517026d8500c"
     end
   end
 
@@ -18,8 +18,8 @@ class Mectl < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/janfonas/mectl-releases/releases/download/v0.18.2/mectl_0.18.2_linux_amd64.tar.gz"
-      sha256 "98d12bed95bb41f5bacc3399ff2fa47dc58eb089771e06e8b033ee44d3f12108"
+      url "https://github.com/janfonas/mectl-releases/releases/download/v0.19.0/mectl_0.19.0_linux_amd64.tar.gz"
+      sha256 "78fc0d0f5d4e162ec241508a49e37090679a59720fc95d2db268aec15237a158"
     end
   end
 
